@@ -1,6 +1,7 @@
 ---
+aliases: ["obsidian/ddd-aggregate"]
 publish: true
-title: "MSA · 서킷 브레이커 (Circuit Breaker)"
+title: "DDD · 애그리거트"
 tags: ["개념"]
 ---
 
@@ -38,11 +39,11 @@ tags: ["개념"]
 
 ## 참조
 
-- PART_OF [[msa|MSA]]
+- PART_OF [[ddd|DDD]]
 
 ## AI 제안
 
 > [!abstract] 커밋으로 복습하기
-> 주문 모듈에 Resilience4j 의존성과 `SERVICE_UNAVAILABLE` 예외 매핑을 추가한 커밋을 확인했습니다. 수업의 `PaymentHttpClient`를 기준으로 3초 시간 제한이 발생한 호출과 회로가 열려 결제 서비스까지 도달하지 않은 호출을 로그로 구분해 보세요.
+> `Cart.removeItem`은 대상 항목을 목록에서 빼고 `assignCart(null)`로 역참조를 끊습니다. `clear()`도 모든 항목의 참조를 먼저 정리합니다. 테스트에서는 삭제 전 항목을 보관한 뒤 목록과 항목 참조를 함께 확인해 보세요.
 >
-> **커밋 근거** · 2caaa3b · `lectures/msa/step5-done`의 수업 클라이언트와 설정
+> **커밋 근거** · 971e615 · 9ccf15b

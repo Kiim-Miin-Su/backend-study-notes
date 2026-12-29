@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/msa-outbox"]
 publish: true
 title: "MSA · 트랜잭셔널 아웃박스 (Outbox)"
 tags: ["개념"]

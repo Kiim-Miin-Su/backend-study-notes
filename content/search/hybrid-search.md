@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/hybrid-search"]
 publish: true
 title: "하이브리드 검색"
 tags: ["개념"]

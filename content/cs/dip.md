@@ -1,6 +1,7 @@
 ---
+aliases: ["obsidian/dip"]
 publish: true
-title: "DDD (도메인 주도 설계)"
+title: "의존성 역전 원칙 (DIP)"
 tags: ["개념"]
 ---
 
@@ -41,6 +42,6 @@ tags: ["개념"]
 ## AI 제안
 
 > [!abstract] 커밋으로 복습하기
-> 장바구니 항목 삭제는 `Cart`가 목록에서 항목을 제거하고 역참조까지 정리하도록 바꿨습니다. 결제의 상태 전이도 `Payment` 안에서 검사하도록 변경했습니다. 두 변경에서 업무 규칙을 갖는 엔티티가 유효한 상태를 지키는 방식을 복습할 수 있습니다.
+> 과제의 `LayeredArchitectureTest`는 `domain`이 Spring·Servlet과 다른 계층을 import하는지 검사합니다. 서비스 모듈을 분리한 변경과 대조하면서, 모듈의 배치 경계와 업무 코드의 소스 의존 방향을 각각 확인해 보세요.
 >
-> **커밋 근거** · 971e615 · 369c68f · [[ddd-aggregate|DDD · 애그리거트]]
+> **커밋 근거** · `homework/ddd-3`의 과제 테스트 · 9019cce · ce45952 · [[ddd|DDD (도메인 주도 설계)]]

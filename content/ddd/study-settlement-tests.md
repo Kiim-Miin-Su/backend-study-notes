@@ -1,6 +1,7 @@
 ---
+aliases: ["obsidian/study-settlement-tests"]
 publish: true
-title: "DDD · 주문 상품 스냅샷과 ID 참조"
+title: "정산 · 브랜치 통합 후 재고 테스트 복구"
 tags: ["공부 기록"]
 date: "2026-12-29"
 ---
@@ -40,6 +41,6 @@ date: "2026-12-29"
 ## AI 제안
 
 > [!abstract] 커밋으로 복습하기
-> `OrderItem`의 `Product` 객체 참조를 `productId`, `productNameSnapshot`, `priceSnapshot`으로 바꿨습니다. `Order`도 `User`와 `Payment` 대신 각각 ID를 저장하도록 변경했습니다. 주문 저장 테스트는 새 팩토리 시그니처에 맞춰 바뀌었습니다.
+> 정산 브랜치에서 `ProductStockTest`를 도메인 패키지의 `Product.register(...)`로 옮겼습니다. 10개 재고의 정상 차감, 초과 요청 후 재고 유지, 0 이하 수량 거부 단언은 그대로 남겼습니다. 이 변경의 근거는 테스트 픽스처 수정이며 정산 계산 구현과 구분됩니다.
 >
-> **커밋 근거** · a17d98d · 7617bfb · 89a0b25
+> **커밋 근거** · 921588e · a105f2c

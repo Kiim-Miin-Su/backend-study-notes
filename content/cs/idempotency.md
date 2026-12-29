@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/idempotency"]
 publish: true
 title: "멱등성"
 tags: ["개념"]

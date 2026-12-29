@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/order-snapshot"]
 publish: true
 title: "주문할 때의 상품명과 가격은 어디에 저장할까요?"
 description: "OrderItem의 상품 스냅샷과 도메인 간 ID 참조"

@@ -1,6 +1,7 @@
 ---
+aliases: ["obsidian/study-order-snapshot"]
 publish: true
-title: "DDD · 재고 수량 검증과 오류 응답"
+title: "DDD · 주문 상품 스냅샷과 ID 참조"
 tags: ["공부 기록"]
 date: "2026-12-29"
 ---
@@ -40,6 +41,6 @@ date: "2026-12-29"
 ## AI 제안
 
 > [!abstract] 커밋으로 복습하기
-> 차감 후 재고와 요청 수량을 혼동하던 조건을 `quantity <= 0` 검사로 고쳤습니다. 서비스 분리 커밋에는 `P003` 재고 부족 코드가 추가됐지만, 컨트롤러의 `ApiResponse.fail(...)` 반환값이 버려지는 경로가 남아 있었습니다. 도메인 상태와 HTTP 오류 본문을 따로 검사해야 하는 사례입니다.
+> `OrderItem`의 `Product` 객체 참조를 `productId`, `productNameSnapshot`, `priceSnapshot`으로 바꿨습니다. `Order`도 `User`와 `Payment` 대신 각각 ID를 저장하도록 변경했습니다. 주문 저장 테스트는 새 팩토리 시그니처에 맞춰 바뀌었습니다.
 >
-> **커밋 근거** · c2d4cef · 7c0e66b · 1fc2124
+> **커밋 근거** · a17d98d · 7617bfb · 89a0b25

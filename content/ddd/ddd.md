@@ -1,6 +1,7 @@
 ---
+aliases: ["obsidian/ddd"]
 publish: true
-title: "MSA (마이크로서비스 아키텍처)"
+title: "DDD (도메인 주도 설계)"
 tags: ["개념"]
 ---
 
@@ -41,6 +42,6 @@ tags: ["개념"]
 ## AI 제안
 
 > [!abstract] 커밋으로 복습하기
-> 상품·주문·결제를 먼저 별도 모듈로 나눴고 이후 서비스 분리를 확장했습니다. Gateway의 `Path` 매칭, Eureka에 등록된 service ID, 실제 요청 도착 로그를 순서대로 확인하면 경로 설정과 등록 문제를 구분할 수 있습니다.
+> 장바구니 항목 삭제는 `Cart`가 목록에서 항목을 제거하고 역참조까지 정리하도록 바꿨습니다. 결제의 상태 전이도 `Payment` 안에서 검사하도록 변경했습니다. 두 변경에서 업무 규칙을 갖는 엔티티가 유효한 상태를 지키는 방식을 복습할 수 있습니다.
 >
-> **커밋 근거** · 9019cce · ce45952 · 90211cc · [[msa-circuit-breaker|MSA · 서킷 브레이커 (Circuit Breaker)]]
+> **커밋 근거** · 971e615 · 369c68f · [[ddd-aggregate|DDD · 애그리거트]]

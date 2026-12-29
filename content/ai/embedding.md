@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/embedding"]
 publish: true
 title: "임베딩"
 tags: ["개념"]

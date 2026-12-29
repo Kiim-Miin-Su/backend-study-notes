@@ -1,6 +1,7 @@
 ---
+aliases: ["obsidian/msa"]
 publish: true
-title: "의존성 역전 원칙 (DIP)"
+title: "MSA (마이크로서비스 아키텍처)"
 tags: ["개념"]
 ---
 
@@ -41,6 +42,6 @@ tags: ["개념"]
 ## AI 제안
 
 > [!abstract] 커밋으로 복습하기
-> 과제의 `LayeredArchitectureTest`는 `domain`이 Spring·Servlet과 다른 계층을 import하는지 검사합니다. 서비스 모듈을 분리한 변경과 대조하면서, 모듈의 배치 경계와 업무 코드의 소스 의존 방향을 각각 확인해 보세요.
+> 상품·주문·결제를 먼저 별도 모듈로 나눴고 이후 서비스 분리를 확장했습니다. Gateway의 `Path` 매칭, Eureka에 등록된 service ID, 실제 요청 도착 로그를 순서대로 확인하면 경로 설정과 등록 문제를 구분할 수 있습니다.
 >
-> **커밋 근거** · `homework/ddd-3`의 과제 테스트 · 9019cce · ce45952 · [[ddd|DDD (도메인 주도 설계)]]
+> **커밋 근거** · 9019cce · ce45952 · 90211cc · [[msa-circuit-breaker|MSA · 서킷 브레이커 (Circuit Breaker)]]

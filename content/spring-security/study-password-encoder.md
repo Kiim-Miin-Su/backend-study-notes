@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/study-password-encoder"]
 publish: true
 title: "Spring Security · 회원 서비스와 비밀번호 인코더 연결"
 tags: ["공부 기록"]

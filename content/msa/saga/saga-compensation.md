@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/saga-compensation"]
 publish: true
 title: "Saga · 보상 트랜잭션"
 tags: ["개념"]

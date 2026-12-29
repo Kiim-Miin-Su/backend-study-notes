@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/ai-usage"]
 publish: true
 title: "AI 활용"
 tags: ["개념"]

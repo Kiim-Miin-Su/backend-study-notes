@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/stock-error"]
 publish: true
 title: "재고 부족이 오류 응답까지 전달되는지 어떻게 확인할까요?"
 description: "재고 수량 검증과 JSON 오류 응답을 별도로 검증하는 실습"

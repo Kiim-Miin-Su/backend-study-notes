@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/elasticsearch"]
 publish: true
 title: "Elasticsearch"
 tags: ["개념"]

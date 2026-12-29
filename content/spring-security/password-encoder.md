@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/password-encoder"]
 publish: true
 title: "인코더를 바꿔도 회원 서비스의 흐름을 유지하려면?"
 description: "회원 유스케이스의 인코더 인터페이스와 Spring Security 구현 연결"

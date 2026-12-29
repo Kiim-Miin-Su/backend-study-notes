@@ -1,0 +1,102 @@
+{
+ "ai-usage.md": [
+  "obsidian/ai-usage.md",
+  "ai/ai-usage.md"
+ ],
+ "config-native.md": [
+  "obsidian/config-native.md",
+  "msa/config/config-native.md"
+ ],
+ "ddd-aggregate-practice.md": [
+  "obsidian/ddd-aggregate-practice.md",
+  "ddd/aggregate/ddd-aggregate-practice.md"
+ ],
+ "ddd-aggregate.md": [
+  "obsidian/ddd-aggregate.md",
+  "ddd/aggregate/ddd-aggregate.md"
+ ],
+ "ddd.md": [
+  "obsidian/ddd.md",
+  "ddd/ddd.md"
+ ],
+ "dip.md": [
+  "obsidian/dip.md",
+  "cs/dip.md"
+ ],
+ "elasticsearch.md": [
+  "obsidian/elasticsearch.md",
+  "search/elasticsearch.md"
+ ],
+ "embedding.md": [
+  "obsidian/embedding.md",
+  "ai/embedding.md"
+ ],
+ "hybrid-search.md": [
+  "obsidian/hybrid-search.md",
+  "search/hybrid-search.md"
+ ],
+ "idempotency.md": [
+  "obsidian/idempotency.md",
+  "cs/idempotency.md"
+ ],
+ "kafka-note.md": [
+  "obsidian/kafka-note.md",
+  "kafka/kafka-note.md"
+ ],
+ "msa-circuit-breaker.md": [
+  "obsidian/msa-circuit-breaker.md",
+  "msa/circuit-breaker/msa-circuit-breaker.md"
+ ],
+ "msa-outbox.md": [
+  "obsidian/msa-outbox.md",
+  "msa/msa-outbox.md"
+ ],
+ "msa-saga.md": [
+  "obsidian/msa-saga.md",
+  "msa/saga/msa-saga.md"
+ ],
+ "msa.md": [
+  "obsidian/msa.md",
+  "msa/msa.md"
+ ],
+ "order-snapshot.md": [
+  "obsidian/order-snapshot.md",
+  "ddd/order-snapshot.md"
+ ],
+ "password-encoder.md": [
+  "obsidian/password-encoder.md",
+  "spring-security/password-encoder.md"
+ ],
+ "saga-compensation.md": [
+  "obsidian/saga-compensation.md",
+  "msa/saga/saga-compensation.md"
+ ],
+ "settlement-rebase-tests.md": [
+  "obsidian/settlement-rebase-tests.md",
+  "ddd/settlement-rebase-tests.md"
+ ],
+ "stock-error.md": [
+  "obsidian/stock-error.md",
+  "ddd/stock-error.md"
+ ],
+ "study-config-server.md": [
+  "obsidian/study-config-server.md",
+  "msa/config/study-config-server.md"
+ ],
+ "study-order-snapshot.md": [
+  "obsidian/study-order-snapshot.md",
+  "ddd/study-order-snapshot.md"
+ ],
+ "study-password-encoder.md": [
+  "obsidian/study-password-encoder.md",
+  "spring-security/study-password-encoder.md"
+ ],
+ "study-settlement-tests.md": [
+  "obsidian/study-settlement-tests.md",
+  "ddd/study-settlement-tests.md"
+ ],
+ "study-stock-validation.md": [
+  "obsidian/study-stock-validation.md",
+  "ddd/study-stock-validation.md"
+ ]
+}

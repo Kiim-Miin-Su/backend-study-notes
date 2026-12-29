@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/study-config-server"]
 publish: true
 title: "MSA · Config Server의 파일 기반 설정"
 tags: ["공부 기록"]

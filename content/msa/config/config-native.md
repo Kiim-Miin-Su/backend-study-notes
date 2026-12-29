@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/config-native"]
 publish: true
 title: "Config Server에서 로컬 설정을 읽으려면?"
 description: "Config Server의 native 백엔드와 클라이언트 요청을 나눠 확인하기"

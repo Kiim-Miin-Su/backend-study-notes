@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/kafka-note"]
 publish: true
 title: "Kafka"
 tags: ["개념"]

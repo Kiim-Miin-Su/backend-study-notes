@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/ddd-aggregate-practice"]
 publish: true
 title: "DDD · 애그리거트 실습 · 주문 총액 불변식"
 tags: ["공부 기록"]

@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/msa-saga"]
 publish: true
 title: "MSA · Saga 패턴"
 tags: ["개념"]

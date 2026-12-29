@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/settlement-rebase-tests"]
 publish: true
 title: "정산 브랜치에서 기존 테스트를 어떻게 이어갈까요?"
 description: "브랜치 통합 뒤 재고 테스트의 생성 API를 바꾸고 단언을 유지한 사례"
