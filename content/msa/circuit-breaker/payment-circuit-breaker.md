@@ -1,4 +1,5 @@
 ---
+aliases: ["msa/payment-circuit-breaker"]
 title: 결제 지연에 서킷 브레이커를 적용하면 무엇이 달라질까요?
 description: TimeLimiter, 서킷 브레이커, 503 응답을 구분해서 확인하는 결제 호출 실습
 publish: true

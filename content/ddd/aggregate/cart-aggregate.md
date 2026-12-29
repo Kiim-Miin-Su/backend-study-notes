@@ -1,4 +1,5 @@
 ---
+aliases: ["ddd/cart-aggregate"]
 title: 장바구니 항목은 누가 바꿔야 할까요?
 description: Cart에서 수량을 검증하고 삭제 후 양방향 참조를 정리하는 방법
 publish: true

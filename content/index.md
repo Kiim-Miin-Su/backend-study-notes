@@ -1,4 +1,5 @@
 ---
+aliases: ["obsidian/index"]
 title: 백엔드 학습 노트
 publish: true
 description: 장바구니의 도메인 규칙에서 결제 서비스의 장애 격리까지
