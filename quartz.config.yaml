@@ -1,7 +1,6 @@
 extends: default
 configuration:
   pageTitle: 백엔드 학습 노트
-  pageTitleSuffix: " · 백엔드 학습 노트"
   locale: ko-KR
   baseUrl: kiim-miin-su.github.io/backend-study-notes
   analytics: null
@@ -32,6 +31,16 @@ configuration:
         tertiary: "#e6af8c"
         highlight: "#2b3d34"
 plugins:
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/content-meta"
+    options:
+      showReadingTime: false
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/Kiim-Miin-Su/backend-study-notes
+        Discord Community: null
   - source: "@quartz-community/created-modified-date"
     options:
       priority: [frontmatter, filesystem]
