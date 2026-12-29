@@ -1,0 +1,43 @@
+extends: default
+configuration:
+  pageTitle: 백엔드 학습 노트
+  pageTitleSuffix: " · 백엔드 학습 노트"
+  locale: ko-KR
+  baseUrl: kiim-miin-su.github.io/backend-study-notes
+  analytics: null
+  publishAssets: referenced
+  theme:
+    fontOrigin: local
+    typography:
+      header: system-ui
+      body: system-ui
+      code: ui-monospace
+    colors:
+      lightMode:
+        light: "#faf8f3"
+        lightgray: "#e6e2d8"
+        gray: "#626660"
+        dark: "#1c302c"
+        darkgray: "#36433d"
+        secondary: "#256454"
+        tertiary: "#8a482b"
+        highlight: "#e7efe8"
+      darkMode:
+        light: "#17221f"
+        lightgray: "#34443c"
+        gray: "#a3b1a8"
+        dark: "#edf1e8"
+        darkgray: "#cbd8ce"
+        secondary: "#97d9b6"
+        tertiary: "#e6af8c"
+        highlight: "#2b3d34"
+plugins:
+  - source: "@quartz-community/created-modified-date"
+    options:
+      priority: [frontmatter, filesystem]
+  - source: "@quartz-community/explicit-publish"
+    enabled: true
+  - source: "@quartz-community/og-image"
+    enabled: false
+  - source: "@quartz-community/cname"
+    enabled: false

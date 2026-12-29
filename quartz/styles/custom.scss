@@ -1,0 +1,102 @@
+@use "./variables.scss" as *;
+
+body {
+  font-family: system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+.page .center {
+  min-width: 0;
+}
+
+.page article {
+  max-width: 46rem;
+  font-size: 1.04rem;
+  line-height: 1.85;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.article-title {
+  max-width: 48rem;
+  margin-block: 1.75rem 0.75rem;
+  font-size: clamp(1.8rem, 4.4vw, 3.1rem);
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.page article h2 {
+  margin-block: 2.45rem 0.75rem;
+  padding-block-start: 0.75rem;
+  border-block-start: 1px solid var(--lightgray);
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+
+.page article a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 0.075em;
+}
+
+.page a:focus-visible,
+.page button:focus-visible,
+.page input:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 3px;
+}
+
+.page article pre,
+.page article .table-container {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.page article pre {
+  padding: 1rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 0.45rem;
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.page article tr:nth-child(even) {
+  background: var(--highlight);
+}
+
+.page article :is(th, td) {
+  padding: 0.5rem 0.75rem;
+  vertical-align: top;
+}
+
+body[data-slug="index"] .page article > p:first-of-type {
+  max-width: 35rem;
+  font-size: 1.2rem;
+}
+
+body[data-slug="index"] .page article ul {
+  list-style: none;
+  padding-inline-start: 0;
+}
+
+body[data-slug="index"] .page article li {
+  padding: 0.65rem 0 0.65rem 1rem;
+  border-inline-start: 2px solid var(--secondary);
+  margin-block: 0.8rem;
+}
+
+@media (max-width: 40rem) {
+  .page article {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .article-title {
+    margin-block-start: 1rem;
+  }
+
+  .page article :is(th, td) {
+    padding: 0.45rem 0.55rem;
+  }
+}
