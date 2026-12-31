@@ -39,9 +39,24 @@
   "obsidian/idempotency.md",
   "cs/idempotency.md"
  ],
+ "jpa-attribute-override.md": [
+  "jpa/jpa-attribute-override.md"
+ ],
+ "jpa-many-to-one-optional.md": [
+  "jpa/jpa-many-to-one-optional.md"
+ ],
+ "jpa-persistable.md": [
+  "jpa/jpa-persistable.md"
+ ],
+ "jpa-pessimistic-lock-mandatory.md": [
+  "jpa/transactions/jpa-pessimistic-lock-mandatory.md"
+ ],
  "kafka-note.md": [
   "obsidian/kafka-note.md",
   "kafka/kafka-note.md"
+ ],
+ "learning-notes.md": [
+  "overview/learning-notes.md"
  ],
  "msa-circuit-breaker.md": [
   "obsidian/msa-circuit-breaker.md",
@@ -74,6 +89,12 @@
  "settlement-rebase-tests.md": [
   "obsidian/settlement-rebase-tests.md",
   "ddd/settlement-rebase-tests.md"
+ ],
+ "spring-patch-field-presence.md": [
+  "http/spring-patch-field-presence.md"
+ ],
+ "spring-transaction-external-api.md": [
+  "jpa/transactions/spring-transaction-external-api.md"
  ],
  "stock-error.md": [
   "obsidian/stock-error.md",
