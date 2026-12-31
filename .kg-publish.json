@@ -1,123 +1,267 @@
 {
  "ai-usage.md": [
   "obsidian/ai-usage.md",
-  "ai/ai-usage.md"
+  "ai/ai-usage.md",
+  "data-ai/llm/ai-usage.md"
+ ],
+ "api-boundaries-with-nestjs-and-fastapi.md": [
+  "web/interfaces/api-boundaries-with-nestjs-and-fastapi.md"
+ ],
+ "aws-and-ecs.md": [
+  "platform/infrastructure/aws-and-ecs.md"
+ ],
+ "backend.md": [
+  "backend/backend.md"
+ ],
+ "cart-aggregate.md": [
+  "ddd/cart-aggregate.md",
+  "ddd/aggregate/cart-aggregate.md",
+  "backend/domain-modeling/cart-aggregate.md"
+ ],
+ "coefficient-matching.md": [
+  "foundations/math/coefficient-matching.md"
  ],
  "config-native.md": [
   "obsidian/config-native.md",
-  "msa/config/config-native.md"
+  "msa/config/config-native.md",
+  "backend/distributed-systems/service-config/config-native.md"
+ ],
+ "container-build-and-delivery.md": [
+  "platform/infrastructure/container-build-and-delivery.md"
+ ],
+ "context-maps-and-layer-boundaries.md": [
+  "backend/domain-modeling/context-maps-and-layer-boundaries.md"
+ ],
+ "data-ai.md": [
+  "data-ai/data-ai.md"
+ ],
+ "data-structures-and-algorithms.md": [
+  "foundations/programming/data-structures-and-algorithms.md"
  ],
  "ddd-aggregate-practice.md": [
   "obsidian/ddd-aggregate-practice.md",
-  "ddd/aggregate/ddd-aggregate-practice.md"
+  "ddd/aggregate/ddd-aggregate-practice.md",
+  "backend/domain-modeling/ddd-aggregate-practice.md"
  ],
  "ddd-aggregate.md": [
   "obsidian/ddd-aggregate.md",
-  "ddd/aggregate/ddd-aggregate.md"
+  "ddd/aggregate/ddd-aggregate.md",
+  "backend/domain-modeling/ddd-aggregate.md"
  ],
  "ddd.md": [
   "obsidian/ddd.md",
-  "ddd/ddd.md"
+  "ddd/index.md",
+  "ddd/ddd.md",
+  "backend/domain-modeling/ddd.md"
  ],
  "dip.md": [
   "obsidian/dip.md",
-  "cs/dip.md"
+  "cs/dip.md",
+  "foundations/programming/dip.md"
  ],
  "elasticsearch.md": [
   "obsidian/elasticsearch.md",
-  "search/elasticsearch.md"
+  "search/elasticsearch.md",
+  "data-ai/search/elasticsearch.md"
  ],
  "embedding.md": [
   "obsidian/embedding.md",
-  "ai/embedding.md"
+  "ai/embedding.md",
+  "data-ai/search/embedding.md"
+ ],
+ "event-identity-and-retries.md": [
+  "backend/events/event-identity-and-retries.md"
+ ],
+ "foundations.md": [
+  "foundations/foundations.md"
+ ],
+ "gateway-routing.md": [
+  "msa/gateway-routing.md",
+  "backend/distributed-systems/gateway-routing.md"
+ ],
+ "grounded-responses-and-streaming.md": [
+  "data-ai/llm/grounded-responses-and-streaming.md"
  ],
  "hybrid-search.md": [
   "obsidian/hybrid-search.md",
-  "search/hybrid-search.md"
+  "search/hybrid-search.md",
+  "data-ai/search/hybrid-search.md"
+ ],
+ "id-generation-and-persist-timing.md": [
+  "backend/persistence/id-generation-and-persist-timing.md"
  ],
  "idempotency.md": [
   "obsidian/idempotency.md",
-  "cs/idempotency.md"
+  "cs/idempotency.md",
+  "backend/events/idempotency.md"
+ ],
+ "image-thresholding-and-edges.md": [
+  "data-ai/machine-learning/image-thresholding-and-edges.md"
+ ],
+ "indexing-and-backfill.md": [
+  "data-ai/search/indexing-and-backfill.md"
  ],
  "jpa-attribute-override.md": [
-  "jpa/jpa-attribute-override.md"
+  "jpa/jpa-attribute-override.md",
+  "backend/persistence/jpa-attribute-override.md"
  ],
  "jpa-many-to-one-optional.md": [
-  "jpa/jpa-many-to-one-optional.md"
+  "jpa/jpa-many-to-one-optional.md",
+  "backend/persistence/jpa-many-to-one-optional.md"
  ],
  "jpa-persistable.md": [
-  "jpa/jpa-persistable.md"
+  "jpa/jpa-persistable.md",
+  "backend/persistence/jpa-persistable.md"
  ],
  "jpa-pessimistic-lock-mandatory.md": [
-  "jpa/transactions/jpa-pessimistic-lock-mandatory.md"
+  "jpa/transactions/jpa-pessimistic-lock-mandatory.md",
+  "backend/transactions/jpa-pessimistic-lock-mandatory.md"
  ],
  "kafka-note.md": [
   "obsidian/kafka-note.md",
-  "kafka/kafka-note.md"
+  "kafka/kafka-note.md",
+  "backend/events/kafka-note.md"
  ],
- "learning-notes.md": [
-  "overview/learning-notes.md"
+ "lti-and-convolution.md": [
+  "foundations/math/lti-and-convolution.md"
+ ],
+ "machine-learning-baselines.md": [
+  "data-ai/machine-learning/machine-learning-baselines.md"
+ ],
+ "memory-and-os.md": [
+  "foundations/programming/memory-and-os.md"
+ ],
+ "model-lifecycle-and-llm-operations.md": [
+  "data-ai/llm/model-lifecycle-and-llm-operations.md"
  ],
  "msa-circuit-breaker.md": [
   "obsidian/msa-circuit-breaker.md",
-  "msa/circuit-breaker/msa-circuit-breaker.md"
+  "msa/circuit-breaker/msa-circuit-breaker.md",
+  "backend/distributed-systems/resilience/msa-circuit-breaker.md"
  ],
  "msa-outbox.md": [
   "obsidian/msa-outbox.md",
-  "msa/msa-outbox.md"
+  "msa/msa-outbox.md",
+  "backend/events/msa-outbox.md"
  ],
  "msa-saga.md": [
   "obsidian/msa-saga.md",
-  "msa/saga/msa-saga.md"
+  "msa/saga/msa-saga.md",
+  "backend/distributed-systems/consistency/msa-saga.md"
  ],
  "msa.md": [
   "obsidian/msa.md",
-  "msa/msa.md"
+  "msa/index.md",
+  "msa/msa.md",
+  "backend/distributed-systems/msa.md"
+ ],
+ "notion-formula-notation.md": [
+  "foundations/study-tools/notion-formula-notation.md"
  ],
  "order-snapshot.md": [
   "obsidian/order-snapshot.md",
-  "ddd/order-snapshot.md"
+  "ddd/order-snapshot.md",
+  "backend/domain-modeling/orders/order-snapshot.md"
  ],
  "password-encoder.md": [
   "obsidian/password-encoder.md",
-  "spring-security/password-encoder.md"
+  "spring-security/password-encoder.md",
+  "backend/security/password-encoder.md"
+ ],
+ "payment-circuit-breaker.md": [
+  "msa/payment-circuit-breaker.md",
+  "msa/circuit-breaker/payment-circuit-breaker.md",
+  "backend/distributed-systems/resilience/payment-circuit-breaker.md"
+ ],
+ "payment-state.md": [
+  "ddd/payment-state.md",
+  "backend/domain-modeling/payment-state.md"
+ ],
+ "platform.md": [
+  "platform/platform.md"
+ ],
+ "python-pandas-and-statistics.md": [
+  "data-ai/datasets/python-pandas-and-statistics.md"
+ ],
+ "react-forms-and-figma-frames.md": [
+  "web/interfaces/react-forms-and-figma-frames.md"
+ ],
+ "rest-response-and-rental-lifetime.md": [
+  "web/interfaces/rest-response-and-rental-lifetime.md"
  ],
  "saga-compensation.md": [
   "obsidian/saga-compensation.md",
-  "msa/saga/saga-compensation.md"
+  "msa/saga/saga-compensation.md",
+  "backend/distributed-systems/consistency/saga-compensation.md"
+ ],
+ "service-discovery-and-gateway.md": [
+  "backend/distributed-systems/service-discovery-and-gateway.md"
+ ],
+ "service-identity-and-authorization.md": [
+  "backend/security/service-identity-and-authorization.md"
  ],
  "settlement-rebase-tests.md": [
   "obsidian/settlement-rebase-tests.md",
-  "ddd/settlement-rebase-tests.md"
+  "ddd/settlement-rebase-tests.md",
+  "backend/transactions/settlement/settlement-rebase-tests.md"
+ ],
+ "shared-constants-and-runtime-config.md": [
+  "backend/distributed-systems/service-config/shared-constants-and-runtime-config.md"
+ ],
+ "shell-streams-and-operations.md": [
+  "platform/infrastructure/shell-streams-and-operations.md"
+ ],
+ "spring-batch-chunk-and-restart.md": [
+  "backend/transactions/settlement/spring-batch-chunk-and-restart.md"
  ],
  "spring-patch-field-presence.md": [
-  "http/spring-patch-field-presence.md"
+  "http/spring-patch-field-presence.md",
+  "web/interfaces/spring-patch-field-presence.md"
  ],
  "spring-transaction-external-api.md": [
-  "jpa/transactions/spring-transaction-external-api.md"
+  "jpa/transactions/spring-transaction-external-api.md",
+  "backend/transactions/spring-transaction-external-api.md"
+ ],
+ "sql-and-relational-models.md": [
+  "data-ai/datasets/sql-and-relational-models.md"
  ],
  "stock-error.md": [
   "obsidian/stock-error.md",
-  "ddd/stock-error.md"
+  "ddd/stock-error.md",
+  "backend/domain-modeling/orders/stock-error.md"
  ],
  "study-config-server.md": [
   "obsidian/study-config-server.md",
-  "msa/config/study-config-server.md"
+  "msa/config/study-config-server.md",
+  "backend/distributed-systems/service-config/study-config-server.md"
  ],
  "study-order-snapshot.md": [
   "obsidian/study-order-snapshot.md",
-  "ddd/study-order-snapshot.md"
+  "ddd/study-order-snapshot.md",
+  "backend/domain-modeling/orders/study-order-snapshot.md"
  ],
  "study-password-encoder.md": [
   "obsidian/study-password-encoder.md",
-  "spring-security/study-password-encoder.md"
+  "spring-security/study-password-encoder.md",
+  "backend/security/study-password-encoder.md"
+ ],
+ "study-paths-and-source-review.md": [
+  "foundations/study-tools/study-paths-and-source-review.md"
  ],
  "study-settlement-tests.md": [
   "obsidian/study-settlement-tests.md",
-  "ddd/study-settlement-tests.md"
+  "ddd/study-settlement-tests.md",
+  "backend/transactions/settlement/study-settlement-tests.md"
  ],
  "study-stock-validation.md": [
   "obsidian/study-stock-validation.md",
-  "ddd/study-stock-validation.md"
+  "ddd/study-stock-validation.md",
+  "backend/domain-modeling/orders/study-stock-validation.md"
+ ],
+ "synchronous-call-failures.md": [
+  "backend/distributed-systems/resilience/synchronous-call-failures.md"
+ ],
+ "web.md": [
+  "web/web.md"
  ]
 }
